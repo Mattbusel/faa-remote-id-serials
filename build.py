@@ -214,6 +214,11 @@ def main(argv: list[str]) -> int:
     manifest = {
         "name": "faa-remote-id-serials",
         "generated_utc": now,
+        # Freshness contract: rebuilt daily; a watchdog re-runs the build if no run succeeded in 25 hours.
+        # Treat the feed as stale once the clock passes stale_after_utc.
+        "refresh_interval_minutes": 1440,
+        "stale_after_utc": (dt.datetime.fromisoformat(now.replace("Z", "+00:00")) + dt.timedelta(hours=48))
+        .isoformat().replace("+00:00", "Z"),
         "docs": len(docs),
         "by_status": {s: sum(1 for d in docs if d["status"] == s) for s in sorted({str(d["status"]) for d in docs})},
         "by_kind": {s: sum(1 for d in docs if d["kind"] == s) for s in sorted({str(d["kind"]) for d in docs})},
