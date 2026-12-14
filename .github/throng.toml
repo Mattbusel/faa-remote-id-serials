@@ -1,0 +1,7 @@
+# throng settings: https://throng.tensorust.com/docs
+provider = "auto"   # picks from your secrets: CLAUDE_CODE_OAUTH_TOKEN, ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY, DEEPSEEK_API_KEY
+model = ""          # empty: the provider's default
+agents = 3          # agents working in parallel
+budget_usd = 5.0    # hard cap on model spend per run
+autofix = false     # true: fix failing checks on pull request branches
+review = false      # true: review new pull requests and post verified fixes
