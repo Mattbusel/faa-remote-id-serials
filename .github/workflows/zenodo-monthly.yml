@@ -1,0 +1,46 @@
+name: zenodo-monthly
+
+# On the 1st of each month: archive that day's data release, plus the source at this commit, as a new
+# version of the Zenodo record (concept DOI in CITATION.cff). Replaces the Zenodo GitHub integration,
+# which made one Zenodo version per daily release.
+on:
+  schedule:
+    - cron: "30 21 1 * *"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to archive (default: data-<today UTC>, else the latest release)"
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zenodo-monthly
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Release assets and source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          tag="${TAG:-data-$(date -u +%Y-%m-%d)}"
+          gh release view "$tag" >/dev/null 2>&1 || tag=$(gh release view --json tagName -q .tagName)
+          mkdir snap
+          gh release download "$tag" -D snap
+          git archive --format=zip --prefix="faa-remote-id-serials-$tag/" -o "snap/faa-remote-id-serials-source.zip" HEAD
+          echo "VERSION=${tag#data-}" >> "$GITHUB_ENV"
+      - name: New Zenodo version
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_RECORD: "25208277"
+        run: python .github/zenodo_snapshot.py snap "$VERSION"
