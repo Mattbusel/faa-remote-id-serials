@@ -1,0 +1,41 @@
+{
+  "upload_type": "software",
+  "title": "FAA Remote ID serials: every FAA Remote ID Declaration of Compliance with its serial numbers (builder and daily feed)",
+  "description": "<p>Every FAA Remote ID Declaration of Compliance (DOC) with its serial numbers and serial ranges, as SQLite, JSON and CSV at one stable URL, rebuilt daily from the FAA UAS Declaration of Compliance public listing (uasdoc.faa.gov). It turns a Remote ID serial number into the make and model of the drone or broadcast module.</p><p>Each Zenodo version archives the builder, its tests and the GitHub workflow at the tagged release. The current data files (remote-id.sqlite.gz, docs.json, docs.csv, serials.json.gz, mfr-codes.json, changes.json, manifest.json) are always at https://github.com/Mattbusel/faa-remote-id-serials/releases/latest</p><p>Not an official FAA product. Code: MIT. Compiled data: CC BY 4.0 (attribute \"faa-remote-id-serials\"); the FAA source data is public domain.</p><p>Remote ID fusion, spoofing detection and FAA airspace alerts: Tensorust UAS Pro, https://uas.tensorust.com/?utm_source=zenodo&utm_medium=record&channel=zenodo</p>",
+  "creators": [
+    {
+      "name": "Tensorust LLC"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "Remote ID",
+    "FAA",
+    "drones",
+    "UAS",
+    "Declaration of Compliance",
+    "serial numbers",
+    "counter-UAS",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Mattbusel/faa-remote-id-serials/releases/latest",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://uasdoc.faa.gov/listDocs",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://uas.tensorust.com/?utm_source=zenodo&utm_medium=record&channel=zenodo",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

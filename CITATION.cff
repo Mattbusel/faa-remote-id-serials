@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "FAA Remote ID serials: every FAA Remote ID Declaration of Compliance with its serial numbers (builder and daily feed)"
+authors:
+  - name: "Tensorust LLC"
+doi: "10.5281/zenodo.25208276"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25208276"
+    description: "Concept DOI on Zenodo: resolves to the latest version; each release also has its own version DOI."
+repository-code: "https://github.com/Mattbusel/faa-remote-id-serials"
+url: "https://github.com/Mattbusel/faa-remote-id-serials/releases/latest"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "Remote ID"
+  - "FAA"
+  - "drones"
+  - "UAS"
+  - "Declaration of Compliance"
+  - "serial numbers"
+  - "counter-UAS"
+  - "open data"
