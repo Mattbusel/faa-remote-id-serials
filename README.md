@@ -41,6 +41,8 @@ def lookup(sn):
 
 The manufacturer-code table alone (`mfr-codes.json`, a few KB) is on the `data` branch for browsers and microcontrollers: `https://raw.githubusercontent.com/Mattbusel/faa-remote-id-serials/data/mfr-codes.json`.
 
+Packages that read this feed: Python `pip install remoteid` then `from remoteid import faa` (`faa.DocDb().lookup(serial)`, `faa.parse_serial(serial).makes`); JavaScript/TypeScript [`@tensorust/remote-id-serial`](https://jsr.io/@tensorust/remote-id-serial) on JSR; Rust [`remote-id-serial`](https://crates.io/crates/remote-id-serial).
+
 In Rust, the [`remoteid`](https://crates.io/crates/remoteid) crate decodes the broadcasts (ASTM F3411 over Bluetooth and Wi-Fi) that carry these serial numbers.
 
 ## Beyond a lookup
