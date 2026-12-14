@@ -20,10 +20,10 @@ https://github.com/Mattbusel/faa-remote-id-serials/releases/latest/download/remo
 ```sh
 curl -sL https://github.com/Mattbusel/faa-remote-id-serials/releases/latest/download/remote-id.sqlite.gz | gunzip > remote-id.sqlite
 sqlite3 remote-id.sqlite "
-  SELECT d.make, d.model, d.status FROM docs d JOIN serials s USING (tracking_number) WHERE s.serial = '1581F5FJD1234567'
+  SELECT d.make, d.model, d.status FROM docs d JOIN serials s USING (tracking_number) WHERE s.serial = '1581A1234567890'
   UNION
   SELECT d.make, d.model, d.status FROM docs d JOIN serial_ranges r USING (tracking_number)
-  WHERE '1581F5FJD1234567' BETWEEN r.first AND r.last AND length(r.first) = length('1581F5FJD1234567');"
+  WHERE '1581A1234567890' BETWEEN r.first AND r.last AND length(r.first) = length('1581A1234567890');"
 ```
 
 Python (standard library):
