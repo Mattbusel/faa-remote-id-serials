@@ -1,0 +1,33 @@
+# Review planning only. No model credentials or write access.
+name: throng
+on:
+  workflow_dispatch:
+    inputs:
+      goal: { description: "What to do", required: false, default: "" }
+      issue: { description: "Issue or pull request number", required: false, default: "" }
+      comment_id: { description: "Comment that asked", required: false, default: "" }
+      actor: { description: "Who asked", required: false, default: "" }
+      mode: { description: "fix, autofix or review", required: false, default: "fix" }
+      branch: { description: "Branch to fix (autofix)", required: false, default: "" }
+      run_id: { description: "Failed run (autofix)", required: false, default: "" }
+      pull: { description: "The number is a pull request", required: false, default: "false" }
+permissions:
+  contents: read
+concurrency:
+  group: throng-${{ inputs.issue || github.run_id }}
+jobs:
+  review-plan:
+    name: Throng review plan (no inference)
+    if: inputs.mode == 'review' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/throng.toml
+          sparse-checkout-cone-mode: false
+      - uses: Mattbusel/throng-action@9c7a626a0327aa3c74c909375371f69725e42235 # v1
+        with:
+          version: v0.5.15
+          dry-run: 'true'
