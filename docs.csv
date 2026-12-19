@@ -1,0 +1,492 @@
+tracking_number,make,model,series,status,kind,revision,updated_utc,serial_count,range_count
+RID000000001,DJI,Mini 3 Pro,,accepted,Unmanned Aircraft,3,2026-02-04T18:19:10.957Z,2,3
+RID000000003,Microdrones,md4-1000,,accepted,Unmanned Aircraft,0,2022-09-09T17:51:55.750Z,0,1
+RID000000004,Microdrones,md4-3000,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,0,1
+RID000000006,Wingtra,WingtraOne Gen II,,accepted,Unmanned Aircraft,0,2022-09-09T18:00:01.854Z,0,1
+RID000000007,DJI,Air 2S,,accepted,Unmanned Aircraft,2,2024-02-12T13:56:18.538Z,0,3
+RID000000008,DJI,AVATA,,accepted,Unmanned Aircraft,1,2024-02-22T16:04:23.364Z,0,2
+RID000000009,DJI,Mavic 3,,accepted,Unmanned Aircraft,1,2024-02-22T16:04:51.460Z,0,2
+RID000000010,DJI,Mavic 3 Cine,,accepted,Unmanned Aircraft,1,2024-02-22T16:05:18.222Z,0,2
+RID000000011,DJI,M30,,accepted,Unmanned Aircraft,1,2024-02-22T16:05:47.567Z,0,2
+RID000000012,DJI,M30T,,accepted,Unmanned Aircraft,1,2024-02-22T16:06:16.613Z,0,2
+RID000000016,BlueMark,db100,,accepted,Broadcast Module,0,2022-09-15T13:42:19.007Z,0,1
+RID000000017,Sony,ARS-S1,,accepted,Unmanned Aircraft,0,2022-09-15T12:52:53.915Z,8999,1
+RID000000019,DJI,M3E,,accepted,Unmanned Aircraft,1,2024-02-22T16:06:42.932Z,0,2
+RID000000020,DJI,M3T,,accepted,Unmanned Aircraft,1,2024-02-22T16:07:04.815Z,0,2
+RID000000021,DJI,M300 RTK,,accepted,Unmanned Aircraft,1,2024-02-22T16:07:34.025Z,0,2
+RID000000025,Dronetag,Mini,,accepted,Broadcast Module,0,2022-09-28T11:58:17.691Z,0,1
+RID000000026,EVO Lite,MDXM,,accepted,Unmanned Aircraft,0,2022-11-06T00:10:02.701Z,0,1
+RID000000027,EVO Lite+,MDXM2,,accepted,Unmanned Aircraft,0,2022-11-06T00:10:02.701Z,0,1
+RID000000030,Autel Robotics,EVO II,,accepted,Unmanned Aircraft,0,2022-10-06T14:56:43.108Z,0,1
+RID000000031,Zephyr Systems,Module 100,,accepted,Broadcast Module,0,2022-10-03T17:52:17.425Z,0,1
+RID000000032,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,0,2022-10-06T14:57:00.216Z,0,1
+RID000000035,Autel Robotics,EVO Lite+,,accepted,Unmanned Aircraft,0,2022-10-12T12:32:52.711Z,0,1
+RID000000038,DJI,Agras T30,,accepted,Unmanned Aircraft,1,2024-03-01T13:27:26.884Z,0,2
+RID000000039,DJI,Agras T40,,accepted,Unmanned Aircraft,1,2024-03-01T13:26:19.384Z,0,2
+RID000000041,DJI,Mavic 3 Classic,,accepted,Unmanned Aircraft,1,2024-02-22T16:07:57.515Z,0,2
+RID000000045,Dronetag,Beacon,,accepted,Broadcast Module,0,2022-11-15T13:05:55.862Z,0,1
+RID000000046,Autel Robotics,Dragonfish Lite,,accepted,Unmanned Aircraft,2,2024-11-20T23:04:14.905Z,5,1
+RID000000047,Autel Robotics,Dragonfish Pro,,accepted,Unmanned Aircraft,8,2026-09-28T18:37:01.099Z,104,2
+RID000000048,Autel Robotics,Dragonfish Standard,,accepted,Unmanned Aircraft,11,2026-09-28T18:36:53.137Z,178,2
+RID000000049,Zephyr Systems,OKO-250,,accepted,Unmanned Aircraft,0,2022-11-15T13:11:58.699Z,0,1
+RID000000054,Inspired Flight,IF1200A,,accepted,Unmanned Aircraft,1,2024-05-17T13:44:48.246Z,0,2
+RID000000055,Zephyr Systems,ARK-350,,accepted,Unmanned Aircraft,0,2022-11-21T19:59:50.710Z,0,1
+RID000000056,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,2,2026-03-20T18:04:50.115Z,12,2
+RID000000057,DJI,M3M,,accepted,Unmanned Aircraft,1,2024-02-22T16:08:20.396Z,0,2
+RID000000058,BlueMark,db120,,accepted,Broadcast Module,0,2022-11-23T13:30:13.422Z,0,1
+RID000000062,DJI,Mini 3,,accepted,Unmanned Aircraft,2,2024-03-01T13:25:36.505Z,2,2
+RID000000063,Drone Defence,AeroPing,,accepted,Broadcast Module,0,2022-12-05T13:06:13.239Z,0,1
+RID000000067,PARROT,ANAFI Ai,,accepted,Unmanned Aircraft,0,2022-12-12T13:37:30.418Z,0,1
+RID000000068,PARROT,ANAFI USA,,accepted,Unmanned Aircraft,0,2022-12-14T12:57:26.401Z,0,1
+RID000000073,Harris Aerial,Carrier H6,,accepted,Unmanned Aircraft,1,2024-04-10T19:26:51.765Z,4,1
+RID000000074,Harris Aerial,Carrier H8E,,accepted,Unmanned Aircraft,0,2022-12-15T12:51:59.375Z,0,1
+RID000000077,Vision Aerial,SwitchBlade-Elite,,accepted,Unmanned Aircraft,1,2025-11-28T20:10:03.704Z,86,1
+RID000000083,Drone Volt,Hercules 20,,accepted,Unmanned Aircraft,0,2022-12-22T13:28:47.250Z,0,1
+RID000000087,Leica Geosystems AG,BLK2FLY,,accepted,Unmanned Aircraft,0,2023-01-10T13:27:34.288Z,0,1
+RID000000088,BlueMark,db121,,accepted,Broadcast Module,0,2023-01-10T13:28:33.062Z,0,1
+RID000000089,BlueMark,db121pcb,,accepted,Broadcast Module,0,2023-01-10T13:29:02.519Z,0,1
+RID000000097,Skydio,X2E SDR21V1,,accepted,Unmanned Aircraft,0,2023-01-17T14:34:30.518Z,0,1
+RID000000098,Skydio,X2E SDR21V2,,accepted,Unmanned Aircraft,0,2023-01-17T14:35:32.942Z,0,1
+RID000000099,Skydio,2+ SDR35V1,,accepted,Unmanned Aircraft,0,2023-01-17T14:35:13.216Z,0,1
+RID000000100,Skydio,2+ SDR35V2,,accepted,Unmanned Aircraft,0,2023-01-17T14:34:53.202Z,0,1
+RID000000113,Vision Aerial,Vector,,accepted,Unmanned Aircraft,1,2026-01-07T19:58:44.701Z,12,1
+RID000000118,Hylio,AG-210,,accepted,Unmanned Aircraft,0,2023-02-13T18:26:24.462Z,0,1
+RID000000119,Hylio,AG-216,,accepted,Unmanned Aircraft,0,2023-02-13T18:27:40.456Z,0,1
+RID000000120,Hylio,AG-230,,accepted,Unmanned Aircraft,0,2023-02-13T18:28:11.430Z,0,1
+RID000000121,Hylio,AG-272,,accepted,Unmanned Aircraft,0,2023-02-13T18:28:32.268Z,0,1
+RID000000123,Watts Innovations,PRISM Sky,,accepted,Unmanned Aircraft,0,2023-02-14T13:48:08.239Z,0,1
+RID000000125,Coretronic Intelligent Robotics Corporation,SIRAS,,accepted,Unmanned Aircraft,0,2023-02-24T16:12:47.204Z,0,1
+RID000000126,Ascent AeroSystems,Spirit,,accepted,Unmanned Aircraft,0,2023-02-21T16:16:43.753Z,0,1
+RID000000132,uAvionix,pingRID,,accepted,Broadcast Module,0,2023-02-28T14:18:06.558Z,0,1
+RID000000138,Microdrones,EasyOne,,accepted,Unmanned Aircraft,1,2024-02-15T18:22:37.517Z,0,2
+RID000000150,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000151,Autel Robotics,EVO Max,,accepted,Unmanned Aircraft,7,2026-03-18T12:42:30.133Z,37259,1
+RID000000160,Ascent AeroSystems,NX30,,accepted,Unmanned Aircraft,0,2023-03-29T14:38:45.730Z,0,1
+RID000000162,XAG,P100,,accepted,Unmanned Aircraft,0,2023-04-04T12:34:12.821Z,0,1
+RID000000163,XAG,P100 Pro,,accepted,Unmanned Aircraft,0,2023-04-04T12:34:37.197Z,0,1
+RID000000168,Event38 Unmanned Systems,E400,,accepted,Unmanned Aircraft,0,2023-04-04T12:35:43.814Z,0,1
+RID000000175,BlueMark,db122fpv,,accepted,Broadcast Module,0,2023-04-07T14:31:10.066Z,0,1
+RID000000181,Hoverfly Technologies,Sentry/Spectre,,accepted,Unmanned Aircraft,0,2023-04-11T13:34:37.789Z,0,1
+RID000000191,Teledyne FLIR,SkyRanger/SkyRaider R70/R80D,,accepted,Unmanned Aircraft,23,2026-04-13T15:56:06.299Z,1523,0
+RID000000192,DJI,Inspire 3,,accepted,Unmanned Aircraft,1,2024-02-22T16:14:13.495Z,0,2
+RID000000196,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-04-24T13:26:07.181Z,1,0
+RID000000197,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-04-24T13:27:06.313Z,1,0
+RID000000198,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-04-24T13:27:26.583Z,1,0
+RID000000204,DJI,Mavic 3 Pro,,accepted,Unmanned Aircraft,0,2023-04-24T13:42:11.566Z,0,1
+RID000000205,DJI,Mavic 3 Pro Cine,,accepted,Unmanned Aircraft,0,2023-04-24T13:42:44.174Z,0,1
+RID000000212,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000222,Event38 Unmanned Systems,E455,,accepted,Unmanned Aircraft,0,2023-05-02T12:54:24.614Z,0,1
+RID000000223,UAS,RC,,accepted,Broadcast Module,1,2025-09-05T15:21:17.806Z,0,1
+RID000000241,Camflite,Aurora,,accepted,Unmanned Aircraft,0,2023-05-10T12:45:08.898Z,0,1
+RID000000242,Camflite,Ascent,,accepted,Unmanned Aircraft,0,2023-05-10T12:45:48.196Z,0,6
+RID000000246,Hylio,AG-210,,accepted,Unmanned Aircraft,0,2023-05-19T14:25:22.079Z,0,1
+RID000000247,Hylio,AG-216,,accepted,Unmanned Aircraft,0,2023-05-19T14:25:47.620Z,0,1
+RID000000248,Hylio,AG-230,,accepted,Unmanned Aircraft,0,2023-05-19T14:26:09.223Z,0,1
+RID000000249,Hylio,AG-272,,accepted,Unmanned Aircraft,0,2023-05-19T14:26:28.341Z,0,1
+RID000000251,Ruko,F11GIM2,,accepted,Unmanned Aircraft,7,2023-07-12T13:07:56.704Z,100000,1
+RID000000252,Dronetag,DRI,,accepted,Broadcast Module,0,2023-05-19T14:32:23.252Z,0,1
+RID000000253,SmartDrone,Discovery 2,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,0,1
+RID000000256,DJI,M350 RTK,,accepted,Unmanned Aircraft,0,2023-05-22T12:47:40.927Z,0,1
+RID000000257,Dronetag,BS,,accepted,Broadcast Module,0,2023-05-19T14:34:26.166Z,0,1
+RID000000271,WISPR,Ranger Pro 1100,,accepted,Unmanned Aircraft,0,2023-05-30T14:11:15.665Z,0,1
+RID000000272,WISPR,Ranger Elite,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,0,1
+RID000000273,DJI,M30 Dock version,,accepted,Unmanned Aircraft,0,2023-05-30T14:16:03.349Z,0,1
+RID000000274,DJI,M30T Dock version,,accepted,Unmanned Aircraft,0,2023-05-30T14:16:20.593Z,0,1
+RID000000281,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-02T14:37:20.149Z,2,0
+RID000000282,Workhorse Aero,WA4-100,,accepted,Unmanned Aircraft,0,2023-06-02T14:41:29.478Z,9998,0
+RID000000283,Draganfly Innovations,Commander3 XL,,accepted,Unmanned Aircraft,5,2026-08-19T15:52:40.584Z,56,0
+RID000000285,Ruko,U11S,,accepted,Unmanned Aircraft,0,2023-07-05T12:10:42.148Z,100000,0
+RID000000286,Ruko,U11PRO,,accepted,Unmanned Aircraft,0,2023-07-05T12:11:08.061Z,100000,0
+RID000000287,Ruko,F11,,accepted,Unmanned Aircraft,0,2023-07-05T12:12:29.477Z,100000,0
+RID000000288,Ruko,F11PRO,,accepted,Unmanned Aircraft,0,2023-07-05T12:14:17.848Z,100000,0
+RID000000290,Holy Stone,HSRID01,,accepted,Broadcast Module,0,2023-06-13T15:17:07.305Z,100000,0
+RID000000296,Sentera,PHX,,accepted,Broadcast Module,0,2023-06-06T15:01:07.697Z,9999,0
+RID000000299,ELIOS 3 UAV,107000,,accepted,Unmanned Aircraft,2,2026-02-27T19:56:34.551Z,57814,1
+RID000000300,Skydio,2 SDRC2V1,,accepted,Unmanned Aircraft,2,2026-09-21T15:57:13.967Z,24905,0
+RID000000309,idME,Pro,,accepted,Broadcast Module,0,2023-07-28T12:41:34.739Z,100000,0
+RID000000312,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-26T11:54:45.940Z,58955,0
+RID000000313,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-26T11:54:10.469Z,58955,0
+RID000000314,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-26T11:55:26.499Z,58956,0
+RID000000315,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-26T11:55:58.566Z,58956,0
+RID000000316,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-26T11:56:21.759Z,58956,0
+RID000000317,Pierce Aerospace,B1,,accepted,Broadcast Module,2,2024-02-12T13:57:33.626Z,50001,1
+RID000000320,Autel Robotics,EVO Nano,,accepted,Unmanned Aircraft,1,2024-01-10T13:43:04.050Z,38260,0
+RID000000321,AgEagle (senseFly),eBee X series,,accepted,Broadcast Module,0,2023-06-30T12:54:10.303Z,58955,0
+RID000000327,Holy Stone,HS600,,accepted,Unmanned Aircraft,0,2023-07-28T12:43:00.715Z,99999,0
+RID000000328,Watts Innovations,PRISM Lite,,accepted,Unmanned Aircraft,0,2023-07-07T11:58:40.343Z,2000,0
+RID000000331,Aurelia,X4,,accepted,Broadcast Module,0,2023-07-12T13:06:27.828Z,6000,0
+RID000000337,Matternet,M2 Block 2,,accepted,Unmanned Aircraft,0,2023-07-12T13:07:25.904Z,50,0
+RID000000338,Censys Technologies,Sentaero 5,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,45,0
+RID000000343,Commaris,SEEKER,,accepted,Unmanned Aircraft,0,2023-07-19T12:28:29.388Z,1,0
+RID000000351,Aurelia,X6 Standard,,accepted,Broadcast Module,0,2023-07-19T12:29:20.809Z,10000,0
+RID000000352,Aurelia,X6 MAX,,accepted,Broadcast Module,0,2023-07-19T12:29:43.019Z,10000,0
+RID000000353,Aurelia,X6 Pro,,accepted,Broadcast Module,0,2023-07-19T12:30:04.876Z,10000,0
+RID000000354,Aurelia,X6 Pro V2,,accepted,Broadcast Module,0,2023-07-19T12:30:26.944Z,10000,0
+RID000000355,Aurelia,X8 Standard,,accepted,Broadcast Module,0,2023-07-19T12:31:35.213Z,10000,0
+RID000000356,Cider Copter,H10,,accepted,Unmanned Aircraft,0,2023-07-28T12:48:46.681Z,2,0
+RID000000357,Aurelia,X8 MAX,,accepted,Broadcast Module,0,2023-07-19T12:30:46.394Z,10000,0
+RID000000358,Aurelia,Tarot 650,,accepted,Broadcast Module,0,2023-07-19T12:31:07.742Z,10000,0
+RID000000363,Elsight Ltd.,HNF4W,,accepted,Broadcast Module,0,2023-07-28T12:49:46.140Z,100000,0
+RID000000365,Elsight Ltd.,HNF4W,,accepted,Broadcast Module,0,2023-07-28T12:50:15.940Z,100000,0
+RID000000367,Elsight Ltd.,HNF4W,,accepted,Broadcast Module,0,2023-07-28T12:50:48.338Z,99999,0
+RID000000368,Elsight Ltd.,HNF4W,,accepted,Broadcast Module,0,2023-07-28T12:51:26.156Z,99999,0
+RID000000370,Elsight Ltd.,HNF4W,,accepted,Broadcast Module,0,2023-07-28T12:52:00.394Z,99999,0
+RID000000373,Percepto AirMax,"Percepto AirMax OGI, Percepto Airmax",,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,4,0
+RID000000376,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000378,Amazon Prime Air,MK27-2,,accepted,Unmanned Aircraft,0,2023-07-28T13:09:40.684Z,70,0
+RID000000379,SJRC,F22s 4K PRO,,accepted,Unmanned Aircraft,0,2023-08-04T13:49:50.295Z,100000,0
+RID000000394,SJRC,F11s 4K PRO,,accepted,Unmanned Aircraft,0,2023-08-04T13:51:05.339Z,100000,0
+RID000000397,Zipline,Sparrow,,accepted,Unmanned Aircraft,0,2023-08-04T13:54:44.818Z,241,0
+RID000000399,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000402,Holy Stone,HS720R,,accepted,Unmanned Aircraft,0,2023-08-04T13:55:27.039Z,100000,0
+RID000000405,DIY-D LLC,DIY-D ESP32-C3-MINI-1,,accepted,Broadcast Module,1,2023-10-08T22:41:16.919Z,999,0
+RID000000411,Holy Stone,HS720G,,accepted,Unmanned Aircraft,0,2023-08-08T12:41:11.302Z,100000,0
+RID000000413,SJRC,F7 4K PRO,,accepted,Unmanned Aircraft,0,2023-08-15T12:18:24.569Z,100000,0
+RID000000414,SJRC,F11 4K PRO,,accepted,Unmanned Aircraft,0,2023-08-17T12:37:15.321Z,100000,0
+RID000000418,Bwine,F7GB2,,accepted,Unmanned Aircraft,0,2023-08-11T14:40:15.977Z,100000,0
+RID000000420,Flightwave,Edge 130,,accepted,Unmanned Aircraft,0,2023-08-10T16:37:47.081Z,650,0
+RID000000421,Skyfront,Perimeter 8,,accepted,Unmanned Aircraft,0,2023-08-10T16:44:41.877Z,500,0
+RID000000422,SJRC,F5s Pro+,,accepted,Unmanned Aircraft,0,2023-08-16T13:18:33.667Z,100000,0
+RID000000423,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,1,2024-01-10T13:42:38.328Z,33469,0
+RID000000428,Arcsky,X55,,accepted,Unmanned Aircraft,2,2026-08-07T12:02:28.443Z,10000,2
+RID000000438,Bwine,F7GB2,,accepted,Unmanned Aircraft,0,2023-08-15T12:25:43.543Z,100000,0
+RID000000447,Veeniix,V11,,accepted,Unmanned Aircraft,0,2023-08-17T12:38:01.438Z,100000,0
+RID000000448,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000454,Teal Drones,Teal 2,,accepted,Unmanned Aircraft,0,2023-08-17T12:39:56.930Z,36500,0
+RID000000458,Holy Stone,HS700E,,accepted,Unmanned Aircraft,0,2023-08-17T12:46:29.729Z,100000,0
+RID000000459,XM2 Labs,XTD-120,,accepted,Unmanned Aircraft,0,2023-08-21T13:18:24.000Z,9799,0
+RID000000461,Spektrum,SPMA9500 SkyID,,accepted,Broadcast Module,4,2025-11-17T20:18:02.172Z,12260,0
+RID000000462,Holy Stone,HS720E,,accepted,Unmanned Aircraft,0,2023-08-21T13:19:26.469Z,100000,0
+RID000000469,Aero Systems West,Heavy Lift Multirotor,,accepted,Unmanned Aircraft,2,2025-09-05T14:57:10.493Z,911,0
+RID000000472,Holy Stone,HS720,,accepted,Unmanned Aircraft,0,2023-08-22T17:20:16.568Z,100000,0
+RID000000473,SJRC,F5s PRO,,accepted,Unmanned Aircraft,0,2023-08-22T17:21:02.513Z,100000,0
+RID000000482,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000488,Wing Aviation LLC,Hummingbird v2,,accepted,Unmanned Aircraft,2,2024-05-17T14:53:14.228Z,5130,0
+RID000000491,Flytrex,FTX-M600P,,accepted,Unmanned Aircraft,0,2023-09-01T14:19:07.290Z,1000,0
+RID000000492,SJRC,F22 4K PRO,,accepted,Unmanned Aircraft,0,2023-09-01T14:22:55.124Z,100000,0
+RID000000498,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000506,Ruko,R111,,accepted,Broadcast Module,0,2023-09-01T15:31:53.450Z,100000,0
+RID000000521,Ruko,F11GIM,,accepted,Unmanned Aircraft,0,2023-09-06T12:57:51.417Z,100000,0
+RID000000524,EXO,X7 Ranger Plus,,accepted,Unmanned Aircraft,0,2023-09-06T13:01:40.748Z,10000,0
+RID000000525,PrecisionVision,PV40X,,accepted,Unmanned Aircraft,0,2023-09-11T14:22:44.060Z,3,0
+RID000000535,EXO,Blackhawk 3 PRO,,accepted,Unmanned Aircraft,0,2023-09-07T12:26:35.955Z,10000,0
+RID000000540,Quantum-Systems,Trinity R14,,accepted,Unmanned Aircraft,0,2023-09-11T14:19:35.462Z,99999,0
+RID000000546,Fotokite,Sigma,,accepted,Unmanned Aircraft,0,2023-09-11T14:20:35.089Z,500,0
+RID000000547,Quantum-Systems,Trinity R10,,accepted,Unmanned Aircraft,0,2023-09-11T14:21:40.929Z,99999,0
+RID000000558,Sony,ARS-S1,,accepted,Unmanned Aircraft,0,2023-09-11T14:27:05.189Z,12309,0
+RID000000569,"ShenZhen C-Fly Intelligent Technology Co.,Ltd",DF-BLE-A,,accepted,Unmanned Aircraft,0,2023-11-16T16:20:06.336Z,100000,0
+RID000000570,Lucid Bots,Sherpa,,accepted,Unmanned Aircraft,2,2026-07-13T16:24:31.728Z,584,1
+RID000000571,C100,Block 1C,,accepted,Unmanned Aircraft,2,2025-11-18T19:48:19.543Z,99999,0
+RID000000581,Tucok,012S,,accepted,Unmanned Aircraft,0,2023-09-28T12:50:09.274Z,100000,0
+RID000000583,Drone-Clone Xperts,LIMITLESS 4S,,accepted,Unmanned Aircraft,0,2023-09-28T12:55:55.793Z,100000,0
+RID000000584,Tucok,193MAX2S,,accepted,Unmanned Aircraft,0,2023-09-28T12:57:04.147Z,100000,0
+RID000000586,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,6,0
+RID000000587,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,3,0
+RID000000594,TRIPLEFINE,TF-15EX,,accepted,Unmanned Aircraft,0,2023-10-04T14:07:27.335Z,100000,0
+RID000000595,TRIPLEFINE,TF35 PRO,,accepted,Unmanned Aircraft,0,2023-10-04T14:08:51.334Z,100000,0
+RID000000597,Quantum-Systems,Trinity R8,,accepted,Unmanned Aircraft,0,2023-09-26T15:28:18.202Z,685,0
+RID000000598,Quantum-Systems,Trinity R7,,accepted,Unmanned Aircraft,0,2023-09-26T15:33:46.794Z,685,0
+RID000000599,Quantum-Systems,Trinity R6,,accepted,Unmanned Aircraft,0,2023-09-26T15:34:15.493Z,2055,0
+RID000000600,Voliro,Voliro T,,accepted,Unmanned Aircraft,7,2026-06-02T17:10:54.269Z,73,5
+RID000000601,Percepto AirMax,OGI,,accepted,Unmanned Aircraft,0,2023-10-04T14:10:11.353Z,1,0
+RID000000609,Tucok,T70,,accepted,Unmanned Aircraft,0,2023-10-04T14:11:38.659Z,100000,0
+RID000000611,XiL,193E,,accepted,Unmanned Aircraft,0,2023-10-04T14:13:58.992Z,100000,0
+RID000000619,Aero Systems West,Intermediate Lift Multirotor,,accepted,Unmanned Aircraft,2,2025-09-05T14:58:13.991Z,300,0
+RID000000626,Ruko,U11GIM2,,accepted,Unmanned Aircraft,0,2023-10-11T14:25:36.846Z,100000,0
+RID000000628,Ruko,U11GIM2,,accepted,Unmanned Aircraft,0,2023-10-11T14:27:10.989Z,100000,0
+RID000000632,Aurelia,Believer,,accepted,Broadcast Module,0,2023-10-11T14:29:55.021Z,10000,0
+RID000000633,Aurelia,Skywalker,,accepted,Broadcast Module,0,2023-10-11T14:30:17.192Z,10000,0
+RID000000634,Aurelia,Talon GT,,accepted,Broadcast Module,0,2023-10-11T14:30:44.461Z,10000,0
+RID000000645,Zing Drone Solutions,Z-RID,,accepted,Broadcast Module,0,2023-10-23T17:45:33.660Z,99999,0
+RID000000653,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,3,0
+RID000000654,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,2,0
+RID000000655,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,1,0
+RID000000660,Explorer,1.3,,accepted,Unmanned Aircraft,0,2023-10-27T14:22:27.135Z,300,0
+RID000000667,Commaris,SEEKER,,accepted,Unmanned Aircraft,0,2023-10-27T14:23:17.488Z,1,0
+RID000000675,Drone-Clone Xperts,RAZOR X,,accepted,Unmanned Aircraft,0,2023-11-01T14:06:50.083Z,100000,0
+RID000000678,Broadcast,Module,,accepted,Broadcast Module,4,2024-04-05T14:16:57.472Z,89,0
+RID000000679,Phoenix UAS,mRID,,accepted,Broadcast Module,0,2023-11-01T14:09:07.890Z,10001,0
+RID000000683,Ruko,F11PRO 2,,accepted,Unmanned Aircraft,0,2023-11-07T14:49:08.845Z,100000,0
+RID000000686,Ruko,U11PRO 2,,accepted,Unmanned Aircraft,0,2023-11-07T14:51:45.678Z,100000,0
+RID000000691,BRINC,LEMUR 2,,accepted,Unmanned Aircraft,0,2023-11-07T14:54:23.804Z,8500,0
+RID000000694,Swoop Aero,Kite,,accepted,Unmanned Aircraft,0,2023-11-07T14:56:01.889Z,1000,0
+RID000000701,SmartDrone,Discovery 3,,accepted,Unmanned Aircraft,0,2023-11-16T16:23:42.154Z,500,0
+RID000000702,SKYFISH,M4,,accepted,Unmanned Aircraft,0,2023-11-21T13:42:00.544Z,10000,0
+RID000000703,SKYFISH,M6,,accepted,Unmanned Aircraft,0,2023-11-21T13:42:56.092Z,10000,0
+RID000000710,Atom UAV,FLATMUAVW,,accepted,Broadcast Module,0,2023-11-30T15:34:47.188Z,9998,0
+RID000000711,Atom UAV (OEM),FLATMUAOW,,accepted,Broadcast Module,0,2023-11-30T15:35:15.548Z,9998,0
+RID000000713,DJI,Mini 4 Pro,,accepted,Unmanned Aircraft,1,2024-03-01T13:25:56.538Z,2,1
+RID000000714,DJI,Air 3,,accepted,Unmanned Aircraft,1,2024-02-22T16:09:01.404Z,2,1
+RID000000715,Drone-Clone Xperts,LIMITLESS 5,,accepted,Unmanned Aircraft,0,2023-11-16T16:40:53.142Z,100000,0
+RID000000722,EXO,Mini Pro+,,accepted,Unmanned Aircraft,0,2023-11-30T15:45:19.647Z,10000,0
+RID000000738,MicroFlight Inc,DB130 UAS Beacon,,accepted,Broadcast Module,0,2024-01-17T13:44:54.271Z,99998,0
+RID000000744,Field,Explorer E30,,accepted,Unmanned Aircraft,0,2023-12-06T15:12:45.736Z,301,0
+RID000000749,Skydio,X10E SR47P,,accepted,Unmanned Aircraft,0,2023-11-30T16:10:05.126Z,69,0
+RID000000750,Skydio,X10E SR47P,,accepted,Unmanned Aircraft,20,2026-01-21T01:55:26.854Z,200008,0
+RID000000752,DJI,Phantom 4 RTK,,accepted,Unmanned Aircraft,1,2024-02-22T16:13:38.850Z,2,1
+RID000000753,DJI,Mavic 2 Enterprise Advanced,,accepted,Unmanned Aircraft,1,2024-02-22T16:10:30.744Z,2,1
+RID000000754,DJI,Mavic Air 2 (MA2UE1N),,accepted,Unmanned Aircraft,1,2024-02-22T16:10:59.797Z,2,1
+RID000000755,DJI,Mavic Air 2 (MA2UE3W),,accepted,Unmanned Aircraft,1,2024-02-22T16:11:30.026Z,2,1
+RID000000756,DJI,FPV,,accepted,Unmanned Aircraft,1,2024-02-22T16:11:57.608Z,2,1
+RID000000757,DJI,Mavic 2 Pro,,accepted,Unmanned Aircraft,1,2024-02-22T16:12:23.814Z,2,1
+RID000000758,DJI,Mavic 2 Zoom,,accepted,Unmanned Aircraft,1,2024-02-22T16:12:49.322Z,2,1
+RID000000759,DJI,Phantom 4 Pro V2.0,,accepted,Unmanned Aircraft,1,2024-02-22T16:13:09.557Z,2,1
+RID000000760,DJI,FlyCart 30,,accepted,Unmanned Aircraft,1,2024-02-22T16:14:33.633Z,2,1
+RID000000769,Ascent AeroSystems Inc,K257B-Spirit,,accepted,Unmanned Aircraft,0,2023-12-06T15:29:46.957Z,10001,0
+RID000000795,Avidrone,210TL,,accepted,Unmanned Aircraft,0,2023-12-20T15:46:44.846Z,6,0
+RID000000797,Field,Urban Explorer,,accepted,Unmanned Aircraft,0,2023-12-20T15:44:10.044Z,301,0
+RID000000815,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,0,2024-01-22T16:22:39.081Z,3838,0
+RID000000818,Autel Robotics,EVO Nano,,accepted,Unmanned Aircraft,0,2024-01-22T16:23:41.636Z,10000,0
+RID000000819,Autel Robotics,EVO Nano,,accepted,Unmanned Aircraft,0,2024-01-22T16:25:00.570Z,8520,0
+RID000000820,Meteodrone,MM-670,,accepted,Unmanned Aircraft,1,2025-06-12T20:24:43.660Z,99,1
+RID000000827,Ruko,R111,,accepted,Broadcast Module,0,2024-01-22T16:29:29.896Z,100000,0
+RID000000828,Ruko,R111,,accepted,Broadcast Module,0,2024-01-22T16:30:02.223Z,100000,0
+RID000000913,Camflite,CRD1,,accepted,Unmanned Aircraft,0,2024-01-10T16:20:05.858Z,2000,0
+RID000000997,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,3,0
+RID000000999,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,0,2024-01-17T15:37:11.056Z,1,0
+RID000001008,Ruko,R111,,accepted,Broadcast Module,0,2024-01-22T16:32:55.073Z,100000,0
+RID000001023,Zing Drone Solutions,Z-RID Lite,,accepted,Broadcast Module,0,2024-01-22T16:46:00.798Z,99999,0
+RID000001030,FACEGLE,E99,,accepted,Unmanned Aircraft,0,2024-01-29T14:33:30.541Z,100000,0
+RID000001035,Anzu Robotics,Raptor,,accepted,Unmanned Aircraft,1,2024-09-24T20:45:53.485Z,16401,0
+RID000001036,Anzu Robotics,Raptor T,,accepted,Unmanned Aircraft,2,2024-09-24T20:39:07.714Z,17612,0
+RID000001038,Autel Robotics,EVO Nano,,accepted,Unmanned Aircraft,10,2026-07-13T14:01:44.972Z,44663,2
+RID000001039,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,0,2024-02-23T16:36:30.684Z,1999,0
+RID000001050,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,0,2024-02-23T16:38:20.779Z,7999,0
+RID000001065,Percepto AirMax,Percepto AirMax,,accepted,Unmanned Aircraft,0,2024-02-02T16:16:34.812Z,10,0
+RID000001066,Percepto AirMax,Percepto AirMax OGI,,accepted,Unmanned Aircraft,1,2024-03-04T14:18:46.222Z,2,0
+RID000001086,Autel Robotics,EVO Lite,,accepted,Unmanned Aircraft,15,2026-08-24T13:14:19.305Z,79590,3
+RID000001087,Autel Robotics,EVO II,,accepted,Unmanned Aircraft,0,2024-02-23T16:41:17.599Z,31318,0
+RID000001097,Applied Aeronautics,Albatross,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,0,1
+RID000001112,Microdrones,EasyOne NDAA,,accepted,Unmanned Aircraft,0,2024-02-23T16:49:27.480Z,0,1
+RID000001121,Dronetag,Beacon gen.2,,accepted,Broadcast Module,0,2024-02-22T16:57:21.803Z,0,1
+RID000001124,Fotokite,Sigma,,accepted,Unmanned Aircraft,0,2024-02-23T17:02:26.741Z,8498,0
+RID000001125,Potensic,RID-916,,accepted,Broadcast Module,0,2024-03-07T16:15:28.985Z,0,1
+RID000001127,Pyka,Pelican,,accepted,Unmanned Aircraft,3,2026-02-04T14:00:38.125Z,35,0
+RID000001128,Avidrone,F4,,accepted,Unmanned Aircraft,0,2024-02-23T17:08:11.560Z,2,0
+RID000001136,DJI,M30T (EU&KR),,accepted,Unmanned Aircraft,0,2024-03-01T13:26:58.558Z,0,1
+RID000001140,SPECTA,AIR,,accepted,Unmanned Aircraft,0,2024-03-13T13:55:49.236Z,0,1
+RID000001141,Zing Drone Solutions,Z-RID Lite V2,,accepted,Broadcast Module,0,2024-03-01T13:37:31.100Z,99998,0
+RID000001142,LISHI,X38,,accepted,Unmanned Aircraft,0,2024-03-01T13:41:58.486Z,0,1
+RID000001144,Pyka,Pelican Cargo,,accepted,Unmanned Aircraft,1,2024-04-12T18:21:13.332Z,15,0
+RID000001150,Holy Stone,HS920,,accepted,Unmanned Aircraft,0,2024-03-07T16:23:16.904Z,0,1
+RID000001151,SJRC,BTM001,,accepted,Broadcast Module,0,2024-03-07T16:25:24.146Z,100000,0
+RID000001157,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-08T15:55:33.889Z,0,1
+RID000001158,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-08T15:55:55.659Z,0,1
+RID000001159,Percepto,AirMax OGI,,accepted,Unmanned Aircraft,0,2024-03-08T15:56:20.001Z,0,1
+RID000001160,Percepto,AirMax OGI,,accepted,Unmanned Aircraft,0,2024-03-08T15:56:47.836Z,0,1
+RID000001161,Watts Innovations,PRISM,,accepted,Unmanned Aircraft,0,2024-03-08T15:59:00.103Z,25,0
+RID000001163,DJI,Agras T10,,accepted,Unmanned Aircraft,0,2024-03-08T15:59:46.675Z,0,1
+RID000001165,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-08T16:01:42.033Z,23,0
+RID000001166,DJI,M3D,,accepted,Unmanned Aircraft,0,2024-03-13T13:57:14.128Z,0,1
+RID000001167,DJI,M3TD,,accepted,Unmanned Aircraft,0,2024-03-13T13:57:51.100Z,0,1
+RID000001169,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-13T14:06:37.015Z,0,1
+RID000001170,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-13T14:10:19.945Z,0,1
+RID000001171,Percepto,AirMax OGI,,accepted,Unmanned Aircraft,0,2024-03-13T14:10:51.380Z,0,1
+RID000001172,Percepto,AirMax OGI,,accepted,Unmanned Aircraft,0,2024-03-13T14:11:22.265Z,0,1
+RID000001175,Holy Stone,HS600D,,accepted,Unmanned Aircraft,0,2024-03-13T14:14:33.965Z,0,1
+RID000001179,Draganfly Innovations,Commander 2,,accepted,Unmanned Aircraft,0,2024-03-13T14:19:20.506Z,4,0
+RID000001181,DJI,Agras T20P,,accepted,Unmanned Aircraft,0,2024-03-13T14:20:34.339Z,0,1
+RID000001183,Cinnamon Drones,RID Broadcast Module,,accepted,Broadcast Module,2,2024-07-25T02:18:59.477Z,0,1
+RID000001189,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-13T14:26:23.707Z,0,1
+RID000001190,Percepto,AirMax OGI,,accepted,Unmanned Aircraft,0,2024-03-13T14:26:44.818Z,0,1
+RID000001201,Percepto,AirMax,,accepted,Unmanned Aircraft,0,2024-03-13T14:07:26.048Z,4,0
+RID000001218,RigiTech,Eiger,,accepted,Unmanned Aircraft,0,2024-03-22T13:10:53.503Z,0,1
+RID000001225,Freefly Systems,Remote ID Upgrade Kit (Alta X),,accepted,Broadcast Module,0,2024-03-22T18:32:13.617Z,0,1
+RID000001240,Freefly Systems,Astro,,accepted,Unmanned Aircraft,2,2026-03-19T22:39:53.363Z,0,3
+RID000001242,Freefly Systems,Alta X,,accepted,Unmanned Aircraft,0,2024-03-22T14:06:11.886Z,0,1
+RID000001258,ACSL,SOTEN,,accepted,Unmanned Aircraft,0,2024-04-05T13:51:26.052Z,77608,0
+RID000001281,Holy Stone,HSRID02,,accepted,Broadcast Module,0,2024-04-05T13:52:40.977Z,0,1
+RID000001293,Triad Drones,Echo,,accepted,Unmanned Aircraft,0,2024-03-29T13:57:28.756Z,99,0
+RID000001300,Censys Technologies,Sentaero 5,,accepted,Unmanned Aircraft,0,2025-09-05T15:21:17.806Z,102,0
+RID000001314,Quadcopter,S400E,,accepted,Unmanned Aircraft,1,2025-07-03T20:11:27.376Z,0,2
+RID000001321,SwellPro,A-RID,,accepted,Broadcast Module,0,2024-03-29T14:51:37.677Z,0,1
+RID000001332,Autel Robotics,Autel Alpha,,accepted,Unmanned Aircraft,18,2026-04-10T18:05:24.942Z,3183,1
+RID000001343,FIMI X8 SE 2022 Drone,FMWRJ03A8,,accepted,Unmanned Aircraft,1,2024-04-30T19:41:27.477Z,0,2
+RID000001376,DJI,Avata 2,,accepted,Unmanned Aircraft,0,2024-04-30T18:58:57.319Z,0,1
+RID000001411,Flytrex,SKY II,,accepted,Unmanned Aircraft,0,2024-04-30T19:27:39.589Z,1000,0
+RID000001456,WISPR,SkyScout Pro,,accepted,Unmanned Aircraft,1,2026-01-06T00:21:44.222Z,0,2
+RID000001457,WISPR,SkyScout,,accepted,Unmanned Aircraft,2,2026-01-07T19:51:11.548Z,10000,2
+RID000001459,Wing Aviation LLC,Hummingbird,,accepted,Unmanned Aircraft,4,2026-12-18T22:01:21.833Z,0,5
+RID000001464,Lumenier,RID,,accepted,Broadcast Module,0,2024-05-13T21:19:13.285Z,0,1
+RID000001501,SwellPro,FD2,,accepted,Unmanned Aircraft,0,2024-05-24T21:33:49.663Z,0,1
+RID000001511,Inspired Flight,IF800,,accepted,Unmanned Aircraft,0,2024-05-17T13:46:10.968Z,0,2
+RID000001563,Commaris,SEEKER,,accepted,Unmanned Aircraft,0,2024-06-10T19:47:14.786Z,1,0
+RID000001564,SJRC,F22 S2 PRO+,,accepted,Unmanned Aircraft,0,2024-05-29T21:04:55.653Z,100000,0
+RID000001575,FrSky,FrID,,accepted,Broadcast Module,0,2024-05-30T20:37:56.359Z,0,1
+RID000001594,DJI,Agras T50 & T25,,accepted,Unmanned Aircraft,0,2024-05-30T21:02:32.318Z,0,1
+RID000001611,Holyton,HT60,,accepted,Broadcast Module,0,2024-05-30T21:29:19.275Z,0,1
+RID000001612,Holyton,HT70,,accepted,Unmanned Aircraft,0,2024-05-30T21:35:20.731Z,0,1
+RID000001622,SHANGHENG,AE86 Pro Max,,accepted,Unmanned Aircraft,0,2024-06-10T20:02:45.344Z,100000,0
+RID000001633,SkySpecs,Foresight V1,,accepted,Unmanned Aircraft,1,2024-06-27T21:01:17.623Z,1,1
+RID000001634,Airobotics,Optimus 1-EX,,accepted,Unmanned Aircraft,0,2024-06-10T20:55:41.714Z,4,0
+RID000001690,Veeniix,V11PRO,,accepted,Unmanned Aircraft,0,2024-06-14T18:40:16.766Z,0,1
+RID000001696,Ruko,F11GIM3,,accepted,Unmanned Aircraft,1,2026-03-06T02:12:19.507Z,0,2
+RID000001709,Ruko,F11PRO 3,,accepted,Unmanned Aircraft,0,2024-06-14T18:53:03.574Z,0,1
+RID000001710,SJRC,F22 S3 PRO,,accepted,Unmanned Aircraft,0,2024-06-17T21:16:43.766Z,100000,0
+RID000001711,Bwine,F7GIM2,,accepted,Unmanned Aircraft,0,2024-06-14T19:33:52.465Z,0,1
+RID000001730,blueflite,461,,accepted,Unmanned Aircraft,1,2024-10-28T19:40:50.281Z,0,2
+RID000001735,Watts Innovations,AERO Sky,,accepted,Unmanned Aircraft,0,2024-06-21T19:05:35.314Z,1,0
+RID000001753,Bwine,B112,,accepted,Broadcast Module,0,2024-07-17T20:52:52.198Z,0,1
+RID000001757,BlueMark,db152fpv,,accepted,Broadcast Module,0,2024-06-24T20:58:44.513Z,0,1
+RID000001758,BlueMark,db153fpv,,accepted,Broadcast Module,0,2024-06-24T20:57:49.017Z,0,1
+RID000001762,SwellPro,FD3,,accepted,Unmanned Aircraft,0,2024-09-10T20:25:07.630Z,0,1
+RID000001806,Broadcast Module,EabloPilot Tag,,accepted,Broadcast Module,0,2024-08-02T18:56:24.391Z,0,1
+RID000001807,Sunflower Labs,Beehive 01,,accepted,Unmanned Aircraft,0,2024-09-10T20:55:19.164Z,0,1
+RID000001810,SkySpecs,Foresight V2,,accepted,Unmanned Aircraft,0,2024-07-05T20:01:06.907Z,0,1
+RID000001826,Global Drone,GD98,,accepted,Unmanned Aircraft,0,2024-07-18T21:37:30.722Z,100000,0
+RID000001843,Amazon Prime Air,MK30,,accepted,Unmanned Aircraft,1,2025-09-05T16:00:19.238Z,0,2
+RID000001861,SJRC,F11s 4K PRO+,,accepted,Unmanned Aircraft,0,2024-09-23T19:27:38.351Z,100000,0
+RID000001864,Hylio,AG-210,,accepted,Unmanned Aircraft,0,2024-11-20T22:19:46.367Z,0,1
+RID000001865,Hylio,AG-216,,accepted,Unmanned Aircraft,0,2024-11-20T22:19:23.375Z,0,1
+RID000001866,Hylio,AG-230,,accepted,Unmanned Aircraft,0,2024-11-27T19:33:00.030Z,0,1
+RID000001867,Hylio,AG-272,,accepted,Unmanned Aircraft,0,2024-11-27T19:29:42.072Z,0,1
+RID000001887,Veeniix,V113,,accepted,Broadcast Module,0,2024-08-05T21:55:27.249Z,0,1
+RID000001894,Black Swift Technologies,S1,,accepted,Unmanned Aircraft,0,2024-11-20T22:37:13.697Z,0,1
+RID000001895,Black Swift Technologies,S2,,accepted,Unmanned Aircraft,0,2024-12-27T21:20:50.668Z,0,1
+RID000001896,Black Swift Technologies,S3,,accepted,Unmanned Aircraft,0,2024-12-27T21:21:29.377Z,0,1
+RID000001915,Gleesfun,G115,,accepted,Broadcast Module,0,2024-08-19T18:36:32.405Z,0,1
+RID000001918,A2Z,Longtail,,accepted,Unmanned Aircraft,2,2025-12-10T03:02:07.083Z,1,2
+RID000001934,FIMI X8 Tele Drone,FMWRJ04A1,,accepted,Unmanned Aircraft,0,2024-08-19T18:50:14.884Z,0,1
+RID000001939,Ruko,R111S,,accepted,Broadcast Module,0,2024-08-19T19:08:06.436Z,0,1
+RID000001948,Veeniix,V113S,,accepted,Broadcast Module,0,2024-08-28T18:56:34.463Z,0,1
+RID000001949,Gleesfun,G115S,,accepted,Broadcast Module,0,2024-08-28T19:10:06.403Z,0,1
+RID000001950,Bwine,B112S,,accepted,Broadcast Module,0,2024-08-28T19:18:06.634Z,0,1
+RID000001955,Light Quadcopter UAV,GDU-S200,,accepted,Unmanned Aircraft,1,2025-12-18T20:15:11.027Z,0,2
+RID000001962,BlueMark,db150,,accepted,Broadcast Module,0,2024-09-04T19:54:25.248Z,0,1
+RID000001969,Autel Robotics,EVO II V3,,accepted,Unmanned Aircraft,10,2026-04-20T17:39:04.104Z,48028,1
+RID000001995,NewBeeDrone,BeeID,,accepted,Broadcast Module,0,2024-09-18T20:54:58.767Z,0,1
+RID000001999,Bwine,F7GIM,,accepted,Unmanned Aircraft,0,2024-09-30T18:36:05.107Z,0,1
+RID000002000,Veeniix,V11Air,,accepted,Unmanned Aircraft,0,2024-09-30T19:32:04.853Z,0,1
+RID000002012,SJRC,F11 S2 PRO,,accepted,Unmanned Aircraft,0,2024-09-30T19:56:27.340Z,100000,0
+RID000002013,SJRC,F11 S3 PRO,,accepted,Unmanned Aircraft,0,2024-10-02T19:35:09.340Z,100000,0
+RID000002037,Aeroo,Aeroo Pro,,accepted,Unmanned Aircraft,0,2024-10-15T20:08:06.822Z,100000,0
+RID000002046,DJI,Air 3S,,accepted,Unmanned Aircraft,0,2024-10-21T19:30:32.099Z,0,1
+RID000002084,BlueMark,db154,,accepted,Broadcast Module,0,2024-11-21T21:57:32.111Z,0,1
+RID000002099,Global Drone,GD98MAX,,accepted,Unmanned Aircraft,0,2024-12-07T01:29:03.003Z,100000,0
+RID000002100,Gleesfun,G11PRO,,accepted,Unmanned Aircraft,0,2024-12-19T04:49:34.569Z,0,1
+RID000002105,SKYFISH,OSPREY,,accepted,Unmanned Aircraft,0,2025-01-10T15:04:45.126Z,0,1
+RID000002107,Ruko,U11PRO2,,accepted,Unmanned Aircraft,0,2025-01-10T15:12:16.323Z,0,1
+RID000002128,Zipline,P2 Zip,,accepted,Unmanned Aircraft,3,2026-06-15T14:48:05.741Z,4285,0
+RID000002133,XiL,019,,accepted,Unmanned Aircraft,0,2024-12-23T17:35:39.679Z,100000,0
+RID000002140,Gleesfun,G11PRO2,,accepted,Unmanned Aircraft,0,2025-08-27T15:52:52.948Z,0,1
+RID000002169,Wing Aviation LLC,Hummingbird,,accepted,Unmanned Aircraft,2,2026-12-18T22:01:13.343Z,0,3
+RID000002190,BRINC,RESPONDER,,accepted,Unmanned Aircraft,3,2026-09-22T11:08:53.526Z,58950,0
+RID000002197,XPECE,ONE,,accepted,Unmanned Aircraft,0,2025-01-15T22:02:59.796Z,100000,0
+RID000002198,DJI,Matrice 4E,,accepted,Unmanned Aircraft,0,2025-01-23T21:55:38.815Z,0,1
+RID000002199,DJI,Matrice 4T,,accepted,Unmanned Aircraft,0,2025-01-23T21:59:48.162Z,0,1
+RID000002205,Aerostar Dynamics,Scout,,accepted,Unmanned Aircraft,0,2025-01-15T22:07:57.377Z,0,1
+RID000002208,Black Swift Technologies,E2,,accepted,Unmanned Aircraft,0,2025-02-01T00:56:08.753Z,0,1
+RID000002214,Aerostar Dynamics,Pro,,accepted,Unmanned Aircraft,0,2025-01-24T18:32:20.114Z,0,1
+RID000002217,BlueMark,db151pcb,,accepted,Broadcast Module,0,2025-02-06T22:12:33.104Z,0,1
+RID000002218,BlueMark,db151,,accepted,Broadcast Module,0,2025-01-29T19:22:39.850Z,0,1
+RID000002220,Aerostar Dynamics,U5501,,accepted,Unmanned Aircraft,0,2025-01-28T01:03:38.883Z,0,1
+RID000002231,Hylio,HYL-150,,accepted,Unmanned Aircraft,0,2025-02-14T22:43:41.387Z,0,1
+RID000002235,TopXGun,3WWDZ-50B,,accepted,Unmanned Aircraft,0,2025-03-07T18:32:37.974Z,0,1
+RID000002237,Potensic,ATOM 2,,accepted,Unmanned Aircraft,2,2026-12-02T18:48:48.694Z,0,3
+RID000002240,XAG,P150,,accepted,Unmanned Aircraft,0,2025-04-07T22:49:21.989Z,0,1
+RID000002245,Censys Technologies,Sentaero 5,,accepted,Unmanned Aircraft,0,2025-04-11T13:23:37.012Z,56,0
+RID000002246,DJI,Matrice 4D,,accepted,Unmanned Aircraft,0,2025-03-14T21:14:20.578Z,0,1
+RID000002247,DJI,Matrice 4TD,,accepted,Unmanned Aircraft,0,2025-03-14T20:55:22.783Z,0,1
+RID000002268,Light Quadcopter UAV,S220,,accepted,Unmanned Aircraft,0,2025-04-02T22:32:08.553Z,0,3
+RID000002269,Light Quadcopter UAV,S220 Pro,,accepted,Unmanned Aircraft,1,2025-07-03T16:52:27.281Z,0,2
+RID000002272,DMR Technologies,Field Ranger X50,,accepted,Unmanned Aircraft,0,2025-03-28T22:02:38.570Z,0,1
+RID000002329,Holy Stone,HSRID03,,accepted,Broadcast Module,0,2025-05-09T19:06:38.618Z,0,1
+RID000002344,Autel Robotics,MDX-1,,accepted,Unmanned Aircraft,11,2026-12-10T12:27:01.956Z,175170,4
+RID000002345,Pyka,Pelican Cargo,,accepted,Unmanned Aircraft,0,2025-05-08T21:13:16.725Z,13,0
+RID000002346,Aurora Flight Sciences,SKIRON-X B003,,accepted,Unmanned Aircraft,0,2025-05-12T20:05:40.236Z,0,1
+RID000002359,Blackswift Technologies,S0 VTOL,,accepted,Unmanned Aircraft,0,2025-05-27T18:56:35.171Z,0,1
+RID000002365,DeltaQuad,Evo,,accepted,Unmanned Aircraft,1,2026-09-24T22:16:37.909Z,3,0
+RID000002367,TopXGun,3WWDZ-U60B,,accepted,Unmanned Aircraft,0,2025-05-28T19:08:58.024Z,0,1
+RID000002375,DJI,Mavic 4 Pro (64 GB),,accepted,Unmanned Aircraft,0,2025-05-27T19:03:22.116Z,0,1
+RID000002376,DJI,Mavic 4 Pro (512 GB),,accepted,Unmanned Aircraft,0,2025-05-16T00:15:59.681Z,0,1
+RID000002381,Holy Stone,HS790,,accepted,Unmanned Aircraft,0,2025-05-28T19:14:29.169Z,0,1
+RID000002395,DMR Technologies,D313,,accepted,Unmanned Aircraft,0,2025-06-02T18:21:57.469Z,0,1
+RID000002412,"Heilongjiang Huida Technology Co., Ltd",3WWDZ-U70A,,accepted,Unmanned Aircraft,0,2025-06-17T01:39:07.395Z,0,1
+RID000002429,Autel Robotics,EVO Nano+,,accepted,Unmanned Aircraft,1,2025-09-10T18:59:36.313Z,1087,0
+RID000002437,Holyton,HT65,,accepted,Broadcast Module,0,2025-07-03T16:40:24.439Z,0,1
+RID000002448,Camflite,Aurora SE,,accepted,Unmanned Aircraft,1,2025-08-15T22:57:31.897Z,0,3
+RID000002465,DMR Technologies,D517,,accepted,Unmanned Aircraft,0,2025-07-03T16:43:06.618Z,0,1
+RID000002486,DJI,Matrice 400,,accepted,Unmanned Aircraft,0,2025-06-24T20:09:13.928Z,0,1
+RID000002509,Contixo Inc.,F33,,accepted,Unmanned Aircraft,0,2025-07-22T18:27:52.026Z,100000,0
+RID000002525,CHCNAV,X500 Rotor UAV,,accepted,Unmanned Aircraft,0,2025-07-22T18:31:41.875Z,0,1
+RID000002530,Camflite,CRD1-SE,,accepted,Unmanned Aircraft,5,2026-01-31T18:52:35.273Z,0,5
+RID000002534,ABZ Innovation,L30,,accepted,Unmanned Aircraft,1,2026-03-23T16:29:16.469Z,9999,1
+RID000002537,Dunlevy Consulting,Angel 1,,accepted,Unmanned Aircraft,0,2025-08-01T14:59:58.787Z,0,1
+RID000002557,Caelone 01,AUDAFV,,accepted,Unmanned Aircraft,0,2025-08-01T15:09:39.991Z,0,1
+RID000002558,Draganfly,Apex,,accepted,Unmanned Aircraft,3,2026-05-21T12:07:40.577Z,25,0
+RID000002565,Censys Technologies,Sentaero 6,,accepted,Unmanned Aircraft,1,2026-02-04T18:31:32.930Z,182,0
+RID000002566,Telegrid LLC,DE-2020,,accepted,Unmanned Aircraft,0,2026-01-30T01:28:26.252Z,0,1
+RID000002569,Exedy Drones,AYRE CX,,accepted,Unmanned Aircraft,0,2025-09-05T14:48:37.372Z,0,3
+RID000002572,PrecisionVision 100X,PV100X,,accepted,Unmanned Aircraft,0,2026-05-11T17:30:02.252Z,0,1
+RID000002574,Talos Drones,Talos T60x,,accepted,Unmanned Aircraft,0,2025-09-05T15:51:17.537Z,0,2
+RID000002576,DJI,Agras T100,,accepted,Unmanned Aircraft,0,2025-09-05T16:02:33.716Z,0,1
+RID000002577,Vesper UAS,Vesper UAS,,accepted,Unmanned Aircraft,0,2025-09-15T13:16:22.198Z,0,1
+RID000002579,DJI,Agras T70P,,accepted,Unmanned Aircraft,0,2025-09-05T16:07:48.751Z,0,1
+RID000002581,DJI,Mini 5 Pro,,accepted,Unmanned Aircraft,0,2025-09-10T19:06:47.244Z,0,1
+RID000002584,DJI,M3TA,,accepted,Unmanned Aircraft,0,2025-09-15T14:05:29.507Z,0,1
+RID000002587,DJI,Agras T25P,,accepted,Unmanned Aircraft,0,2025-09-22T18:36:56.326Z,0,1
+RID000002588,XAG,P60,,accepted,Unmanned Aircraft,0,2025-09-30T20:35:47.098Z,0,1
+RID000002590,Wingtra,WingtraRAY,,accepted,Unmanned Aircraft,0,2025-09-24T23:45:10.729Z,0,1
+RID000002593,ZERO ZERO ROBOTICS,ZZ-H-1-003,,accepted,Unmanned Aircraft,0,2025-09-27T01:13:41.747Z,0,1
+RID000002594,ZERO ZERO ROBOTICS,ZZ-H-1-004,,accepted,Unmanned Aircraft,0,2025-09-27T01:22:17.974Z,0,1
+RID000002596,Bwine,F7GB3,,accepted,Unmanned Aircraft,0,2025-11-15T00:40:21.535Z,0,1
+RID000002597,WISPR,SkyScout 2+,,accepted,Unmanned Aircraft,0,2025-11-14T14:09:15.710Z,0,1
+RID000002599,SkySpecs,Foresight V2-C,,accepted,Unmanned Aircraft,0,2025-11-18T14:32:53.393Z,0,1
+RID000002601,Tofect,T60A,,accepted,Unmanned Aircraft,0,2025-11-18T14:38:11.284Z,0,1
+RID000002602,XAG,P150 Max,,accepted,Unmanned Aircraft,0,2025-11-19T03:07:52.860Z,0,1
+RID000002603,Aerobits,idME+,,accepted,Broadcast Module,0,2025-11-18T14:53:20.320Z,100001,0
+RID000002604,Aerobits,idME,,accepted,Broadcast Module,0,2025-11-18T14:53:07.159Z,100001,0
+RID000002607,Rainmaker,Elijah,,accepted,Unmanned Aircraft,0,2025-11-21T15:02:14.701Z,0,1
+RID000002613,Dunlevy Consulting,Angel 2,,accepted,Unmanned Aircraft,0,2025-11-21T17:45:24.352Z,0,1
+RID000002615,ABZ Innovation,L10,,accepted,Unmanned Aircraft,1,2026-03-25T17:41:10.830Z,9999,1
+RID000002616,ABZ Innovation,C10,,accepted,Unmanned Aircraft,1,2026-01-12T19:41:21.190Z,9999,1
+RID000002617,Sustainable Skylines,AERO Sky,,accepted,Unmanned Aircraft,0,2025-12-18T19:46:32.472Z,0,1
+RID000002620,DJI,FlyCart 100,,accepted,Unmanned Aircraft,0,2025-12-03T22:31:25.103Z,0,1
+RID000002621,Antigravity,A1(DE001),,accepted,Unmanned Aircraft,0,2025-11-28T20:07:08.542Z,0,1
+RID000002622,Nokia,P591013,,accepted,Unmanned Aircraft,0,2025-12-09T00:16:16.172Z,129,0
+RID000002624,Aerostar Dynamics,Scout V2,,accepted,Unmanned Aircraft,0,2025-12-09T03:46:01.668Z,0,1
+RID000002625,Blackbird,Block 4/5,,accepted,Unmanned Aircraft,0,2026-01-27T01:02:07.029Z,406,0
+RID000002629,Wingcopter,198,,accepted,Unmanned Aircraft,1,2026-09-21T13:07:29.103Z,6,0
+RID000002630,Ceres Air LLC,C31,,accepted,Unmanned Aircraft,0,2026-02-17T18:11:42.805Z,0,1
+RID000002645,Ceres Air LLC,C6,,accepted,Unmanned Aircraft,0,2026-03-13T16:09:03.318Z,0,1
+RID000002646,WISPR,SkyScout E,,accepted,Unmanned Aircraft,0,2026-01-29T23:52:41.622Z,0,1
+RID000002648,Arcsky,Xplorer,,accepted,Unmanned Aircraft,0,2026-02-10T01:25:46.914Z,0,3
+RID000002650,DJI,DJI Avata 360 (DVN3NT),,accepted,Unmanned Aircraft,0,2026-02-13T18:57:13.736Z,0,1
+RID000002651,DJI,Avata 360 (DVN3XT),,accepted,Unmanned Aircraft,0,2026-02-27T19:27:23.454Z,0,1
+RID000002653,SubUAS LLC,NV8,,accepted,Unmanned Aircraft,0,2026-02-04T18:52:17.214Z,0,1
+RID000002659,Freefly Systems,Alta X Gen2,,accepted,Unmanned Aircraft,0,2026-03-18T12:26:24.618Z,0,1
+RID000002663,PARROT,PARROT ANAFI UKR GOV,,accepted,Unmanned Aircraft,0,2026-03-20T12:52:50.072Z,0,1
+RID000002664,SkySpecs,Foresight V2-E,,accepted,Unmanned Aircraft,0,2026-04-17T16:13:28.073Z,0,1
+RID000002665,Flyby Robotics,F-11,,accepted,Unmanned Aircraft,0,2026-07-22T23:57:50.535Z,0,1
+RID000002666,Aero Systems West,RID Broadcast Module,,accepted,Broadcast Module,0,2026-04-14T17:11:47.583Z,2500,0
+RID000002668,SmartDrone,Magellan,,accepted,Unmanned Aircraft,0,2026-05-07T20:45:48.148Z,0,1
+RID000002670,Skydio,R10 SDR5PC,,accepted,Unmanned Aircraft,1,2026-06-02T16:47:58.641Z,201328,0
+RID000002673,Autel Robotics,EVO Max,,accepted,Unmanned Aircraft,1,2026-08-17T14:21:55.284Z,257,0
+RID000002674,Amor Fati Industries (dba Seneca),Argo-3,,accepted,Unmanned Aircraft,0,2026-09-15T22:38:57.965Z,65,0
+RID000002676,Terra Drone Corporation,Model M1,,accepted,Unmanned Aircraft,0,2026-05-11T12:46:17.727Z,0,1
+RID000002678,ABZ Innovation,L50,,accepted,Unmanned Aircraft,0,2026-05-08T18:35:05.750Z,0,1
+RID000002680,"Hylio, Inc.",ARES BLUE,,accepted,Unmanned Aircraft,0,2026-06-08T14:33:35.428Z,0,1
+RID000002683,Avol,10,,accepted,Unmanned Aircraft,0,2026-05-27T19:22:02.614Z,0,1
+RID000002688,Hylio,PEGASUS HYL-30,,accepted,Unmanned Aircraft,0,2026-09-08T14:29:33.057Z,0,1
+RID000002689,Hylio,PHOTON HYL-10,,accepted,Unmanned Aircraft,0,2026-07-01T22:31:18.874Z,0,1
+RID000002690,Hylio,ATLAS HYL-300,,accepted,Unmanned Aircraft,0,2026-07-09T22:44:41.292Z,0,1
+RID000002694,Aurelia,X8 PRO,,accepted,Broadcast Module,0,2026-08-20T15:23:28.833Z,10000,0
+RID000002695,Vision Aerial,Vulcan S,,accepted,Unmanned Aircraft,0,2026-07-01T14:49:06.404Z,0,1
+RID000002696,Angel Aerial Systems,Trio Scout,,accepted,Unmanned Aircraft,0,2026-08-03T20:46:34.018Z,0,1
+RID000002698,Trace UAS,Trace UAS,,accepted,Unmanned Aircraft,0,2026-08-17T17:22:48.754Z,0,1
+RID000002705,Harris Aerial,Carrier H6HL,,accepted,Unmanned Aircraft,0,2026-11-09T17:34:00.137Z,0,1
+RID000002707,Matternet,M2,,accepted,Unmanned Aircraft,0,2026-07-29T15:27:12.911Z,0,1
+RID000002710,"Agricision, Inc",Bubba-18G,,accepted,Unmanned Aircraft,0,2026-12-02T22:42:52.040Z,10,0
+RID000002714,Elevon,Z30,,accepted,Unmanned Aircraft,0,2026-12-11T21:08:53.278Z,0,1
+RID000002716,Elevon,Z80,,accepted,Unmanned Aircraft,0,2026-12-11T21:09:05.183Z,0,1
+RID000002725,Voltair,Faraday-1,,accepted,Unmanned Aircraft,0,2026-10-06T12:31:48.110Z,0,1
+RID000002731,Manna Drone Delivery,3.8.3,,accepted,Unmanned Aircraft,1,2026-11-17T18:41:13.147Z,63,0
+RID000002734,Hylio,ATLAS Blue,,accepted,Unmanned Aircraft,0,2026-10-14T21:29:00.568Z,0,1
+RID000002735,Hylio,PEGASUS Blue,,accepted,Unmanned Aircraft,0,2026-10-26T12:03:06.925Z,0,1
+RID000002736,Hylio,PHOTON Blue,,accepted,Unmanned Aircraft,0,2026-10-16T17:00:04.614Z,0,1
+RID000002739,FlyingBasket,FB4,,accepted,Unmanned Aircraft,0,2026-11-10T16:50:34.946Z,0,1
+RID000002743,Birdstop,Fealty,,accepted,Unmanned Aircraft,2,2026-11-09T15:44:59.314Z,559,0
+RID000002744,DefendEye,Overwatch DE400100,,accepted,Unmanned Aircraft,1,2026-11-10T21:06:50.027Z,10001,0
+RID000002746,Meteomatics,NanoID,,accepted,Broadcast Module,0,2026-11-04T16:45:48.394Z,0,1
+RID000002747,Javelina Propeller Laboratory,Quiver,,accepted,Unmanned Aircraft,0,2026-11-09T19:46:08.716Z,0,1
+RID000002757,Elevon,Z50,,accepted,Unmanned Aircraft,0,2026-12-11T21:09:13.754Z,0,1

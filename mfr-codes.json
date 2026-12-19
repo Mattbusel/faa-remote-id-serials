@@ -1,0 +1,485 @@
+{
+"generated_utc": "2026-12-19T12:45:53Z",
+"codes": {
+"1581": [
+"DJI"
+],
+"1587": [
+"AgEagle (senseFly)"
+],
+"1588": [
+"PARROT"
+],
+"1595": [
+"Sunflower Labs"
+],
+"1596": [
+"A2Z",
+"Dronetag"
+],
+"1605": [
+"Pyka"
+],
+"1607": [
+"Wingcopter"
+],
+"1620": [
+"Aero Systems West"
+],
+"1633": [
+"Wing Aviation LLC"
+],
+"1634": [
+"ACSL"
+],
+"1635": [
+"Wing Aviation LLC"
+],
+"1641": [
+"Applied Aeronautics"
+],
+"1644": [
+"Microdrones"
+],
+"1656": [
+"Quantum-Systems"
+],
+"1663": [
+"Wing Aviation LLC"
+],
+"1668": [
+"Skydio"
+],
+"1698": [
+"RigiTech"
+],
+"1701": [
+"Percepto",
+"Percepto AirMax"
+],
+"1705": [
+"Pyka"
+],
+"1710": [
+"Atom UAV"
+],
+"1718": [
+"Censys Technologies"
+],
+"1720": [
+"Leica Geosystems AG"
+],
+"1728": [
+"Sony"
+],
+"1744": [
+"Wingtra"
+],
+"1748": [
+"Autel Robotics",
+"EVO Lite",
+"EVO Lite+"
+],
+"1759": [
+"ABZ Innovation"
+],
+"1767": [
+"Teledyne FLIR"
+],
+"1774": [
+"UAS"
+],
+"1785": [
+"Watts Innovations"
+],
+"1786": [
+"Amazon Prime Air"
+],
+"1787": [
+"Avidrone",
+"BlueMark",
+"Commaris"
+],
+"1788": [
+"Vision Aerial"
+],
+"1790": [
+"Hylio",
+"Hylio, Inc."
+],
+"1791": [
+"Inspired Flight"
+],
+"1792": [
+"uAvionix"
+],
+"1795": [
+"Zephyr Systems"
+],
+"1796": [
+"Drone Defence"
+],
+"1798": [
+"Sentera"
+],
+"1801": [
+"Drone Volt"
+],
+"1807": [
+"Event38 Unmanned Systems"
+],
+"1808": [
+"Draganfly",
+"Draganfly Innovations"
+],
+"1809": [
+"Aerobits",
+"idME"
+],
+"1810": [
+"Matternet"
+],
+"1812": [
+"Ascent AeroSystems",
+"Ascent AeroSystems Inc"
+],
+"1813": [
+"Harris Aerial"
+],
+"1816": [
+"Explorer",
+"Field"
+],
+"1817": [
+"Freefly Systems"
+],
+"1826": [
+"ELIOS 3 UAV"
+],
+"1836": [
+"Coretronic Intelligent Robotics Corporation"
+],
+"1839": [
+"Teal Drones"
+],
+"1840": [
+"Voliro"
+],
+"1843": [
+"blueflite"
+],
+"1849": [
+"Spektrum"
+],
+"1860": [
+"XiL"
+],
+"1862": [
+"DeltaQuad"
+],
+"1863": [
+"XAG"
+],
+"1865": [
+"Holy Stone"
+],
+"1866": [
+"SmartDrone"
+],
+"1867": [
+"Hoverfly Technologies"
+],
+"1869": [
+"Ruko"
+],
+"1871": [
+"Camflite"
+],
+"1872": [
+"Camflite",
+"Veeniix"
+],
+"1873": [
+"Zipline"
+],
+"1875": [
+"Bwine"
+],
+"1877": [
+"Lucid Bots"
+],
+"1879": [
+"Flightwave"
+],
+"1884": [
+"Workhorse Aero"
+],
+"1886": [
+"Flytrex"
+],
+"1889": [
+"WISPR"
+],
+"1891": [
+"Zing Drone Solutions"
+],
+"1892": [
+"SJRC"
+],
+"1893": [
+"Pierce Aerospace"
+],
+"1894": [
+"Drone-Clone Xperts"
+],
+"1895": [
+"EXO"
+],
+"1898": [
+"Fotokite"
+],
+"1900": [
+"Tucok"
+],
+"1901": [
+"Meteodrone",
+"Meteomatics"
+],
+"1902": [
+"Elsight Ltd."
+],
+"1904": [
+"ShenZhen C-Fly Intelligent Technology Co.,Ltd"
+],
+"1906": [
+"Aurelia"
+],
+"1907": [
+"Anzu Robotics"
+],
+"1908": [
+"MicroFlight Inc"
+],
+"1910": [
+"Potensic"
+],
+"1911": [
+"Cider Copter"
+],
+"1914": [
+"BRINC"
+],
+"1922": [
+"TRIPLEFINE"
+],
+"1924": [
+"Arcsky"
+],
+"1925": [
+"DIY-D LLC"
+],
+"1926": [
+"Skyfront"
+],
+"1928": [
+"XM2 Labs"
+],
+"1930": [
+"SwellPro"
+],
+"1933": [
+"Triad Drones"
+],
+"1934": [
+"C100"
+],
+"1935": [
+"Broadcast"
+],
+"1937": [
+"PrecisionVision",
+"PrecisionVision 100X"
+],
+"1939": [
+"SPECTA"
+],
+"1943": [
+"LISHI"
+],
+"1947": [
+"Swoop Aero"
+],
+"1949": [
+"SKYFISH"
+],
+"1961": [
+"Phoenix UAS"
+],
+"1968": [
+"Light Quadcopter UAV",
+"Quadcopter"
+],
+"1969": [
+"SkySpecs"
+],
+"1971": [
+"FIMI X8 SE 2022 Drone",
+"FIMI X8 Tele Drone"
+],
+"1972": [
+"Lumenier"
+],
+"1973": [
+"FrSky"
+],
+"1984": [
+"Nokia"
+],
+"1990": [
+"FACEGLE"
+],
+"1995": [
+"Blackbird"
+],
+"2003": [
+"Holyton"
+],
+"2009": [
+"Cinnamon Drones"
+],
+"2014": [
+"FlyingBasket"
+],
+"2021": [
+"SHANGHENG"
+],
+"2030": [
+"Telegrid LLC"
+],
+"2046": [
+"Aurora Flight Sciences"
+],
+"2047": [
+"Airobotics"
+],
+"2049": [
+"Aeroo"
+],
+"2051": [
+"Broadcast Module"
+],
+"2054": [
+"Global Drone"
+],
+"2055": [
+"Gleesfun"
+],
+"2061": [
+"Aerostar Dynamics"
+],
+"2068": [
+"Black Swift Technologies",
+"Blackswift Technologies"
+],
+"2071": [
+"NewBeeDrone"
+],
+"2078": [
+"CHCNAV"
+],
+"2095": [
+"ZERO ZERO ROBOTICS"
+],
+"2098": [
+"XPECE"
+],
+"2104": [
+"Talos Drones"
+],
+"2105": [
+"Flyby Robotics"
+],
+"2108": [
+"Trace UAS",
+"Vesper UAS"
+],
+"2110": [
+"DMR Technologies"
+],
+"2111": [
+"TopXGun"
+],
+"2123": [
+"Dunlevy Consulting"
+],
+"2124": [
+"Avol"
+],
+"2125": [
+"Exedy Drones"
+],
+"2126": [
+"Caelone 01"
+],
+"2129": [
+"Heilongjiang Huida Technology Co., Ltd"
+],
+"2132": [
+"Angel Aerial Systems"
+],
+"2137": [
+"Antigravity"
+],
+"2146": [
+"Contixo Inc."
+],
+"2148": [
+"Sustainable Skylines"
+],
+"2157": [
+"Ceres Air LLC"
+],
+"2160": [
+"Rainmaker"
+],
+"2161": [
+"Tofect"
+],
+"2164": [
+"Terra Drone Corporation"
+],
+"2165": [
+"A2Z"
+],
+"2183": [
+"SubUAS LLC"
+],
+"2187": [
+"Amor Fati Industries (dba Seneca)"
+],
+"2196": [
+"Birdstop"
+],
+"2199": [
+"Voltair"
+],
+"2205": [
+"DefendEye"
+],
+"2207": [
+"Agricision, Inc"
+],
+"2218": [
+"Manna Drone Delivery"
+],
+"2224": [
+"Elevon"
+],
+"2230": [
+"Javelina Propeller Laboratory"
+],
+"A2ZD": [
+"A2Z"
+]
+}
+}

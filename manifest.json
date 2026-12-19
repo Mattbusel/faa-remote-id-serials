@@ -1,0 +1,52 @@
+{
+ "name": "faa-remote-id-serials",
+ "generated_utc": "2026-12-19T12:45:53Z",
+ "refresh_interval_minutes": 1440,
+ "stale_after_utc": "2026-12-21T12:45:53Z",
+ "docs": 491,
+ "by_status": {
+  "accepted": 491
+ },
+ "by_kind": {
+  "Broadcast Module": 90,
+  "Unmanned Aircraft": 401
+ },
+ "serials": 8998670,
+ "serial_ranges": 362,
+ "manufacturer_codes": 154,
+ "serial_lookup_failed": [],
+ "files": {
+  "docs.json": {
+   "bytes": 121547,
+   "sha256": "00019a39861487ae77413f3bea3aeeb942988b35b5ff76572cfe83e02c7ed736"
+  },
+  "docs.csv": {
+   "bytes": 46472,
+   "sha256": "60e8d32f193c0279ad742d4b7ef8233d2823392b100e9e530043383c7b0bda16"
+  },
+  "serials.json.gz": {
+   "bytes": 22794387,
+   "sha256": "5451cd3d7a0fc1f3e7e7ee99bbb7e6b1911e8ae35b2e9df465d425ff303bfc77"
+  },
+  "mfr-codes.json": {
+   "bytes": 4582,
+   "sha256": "5eded257b8e2187689fed6ca2464fa6b5a81446482cc5c6b845b0a5039b235f3"
+  },
+  "remote-id.sqlite.gz": {
+   "bytes": 90927020,
+   "sha256": "f9e7603ea9f2f329a7678d0a121f7a76d828057dff960f577f1d9f0230683b17"
+  },
+  "changes.json": {
+   "bytes": 148,
+   "sha256": "33a9cbc2c0dc804e66349851e6743dfdf576d0e80135bbaacf64a92913846a2e"
+  }
+ },
+ "source": "FAA UAS Declaration of Compliance public listing (uasdoc.faa.gov); not an official FAA product",
+ "license": "CC BY 4.0 for the compilation; FAA source data is public domain",
+ "repository": "https://github.com/Mattbusel/faa-remote-id-serials",
+ "latest": "https://github.com/Mattbusel/faa-remote-id-serials/releases/latest/download/",
+ "premium": {
+  "what": "Live Remote ID analysis: receiver fusion across sites, spoofing detection (serials, positions and signal geometry that do not add up), FAA airspace and TFR checks on every track, alerts and flight history",
+  "url": "https://uas.tensorust.com/?channel=faa-remote-id-serials&utm_source=faa-remote-id-serials"
+ }
+}
